@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes zoom-in {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes animate-in {
+  from { opacity: 0; transform: translateY(-10px) scale(0.95); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.animate-in { animation: animate-in 0.2s ease-out; }
+.fade-in { animation: fade-in 0.2s ease-out; }
+.zoom-in { animation: zoom-in 0.2s ease-out; }
+
+.max-h-96::-webkit-scrollbar { width: 4px; }
+.max-h-96::-webkit-scrollbar-track { background: #1f2937; border-radius: 4px; }
+.max-h-96::-webkit-scrollbar-thumb { background: #6b7280; border-radius: 4px; }
+.max-h-96::-webkit-scrollbar-thumb:hover { background: #9ca3af; }
+
+.transform { transition: transform 0.2s ease-in-out; }
+.hover\:scale-102:hover { transform: scale(1.02); }
+
+.container {
+  width: 100%;
+  margin: 0 auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+@media (min-width: 640px) { .container { max-width: 640px; } }
+@media (min-width: 768px) { .container { max-width: 768px; } }
+@media (min-width: 1024px) { .container { max-width: 1024px; } }
+@media (min-width: 1280px) { .container { max-width: 1280px; } }
+@media (min-width: 1536px) { .container { max-width: 1536px; } }
